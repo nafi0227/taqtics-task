@@ -1,0 +1,113 @@
+.p-button {
+font-weight: 600;
+border-radius: 8px;
+}
+
+.p-field {
+margin-bottom: 1.5rem;
+}
+
+.p-field label {
+font-weight: 500;
+margin-bottom: 0.5rem;
+display: block;
+color: #374151;
+
+}
+
+.p-inputtext, .p-dropdown {
+width: 100%;
+border-radius: 8px;
+}
+
+.p-checkbox-label, .p-radiobutton-label {
+margin-left: 0.5rem;
+}
+
+.p-message {
+margin-top: 0.5rem;
+border-radius: 8px;
+}
+
+.complaint-form h1 {
+color: #1f2937;
+margin-bottom: 1rem;
+text-align: center;
+}
+
+.complaint-form h2 {
+color: #374151;
+margin-bottom: 0.5rem;
+}
+
+.complaint-form h3 {
+color: #374151;
+margin-top: 0;
+margin-bottom: 1.5rem;
+border-bottom: 1px solid #e5e7eb;
+padding-bottom: 0.5rem;
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+
+.card {
+animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+from {
+    opacity: 0;
+    transform: translateY(20px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+
+/* Utility classes */
+.mb-4 {
+margin-bottom: 1rem;
+}
+
+.mb-6 {
+margin-bottom: 1.5rem;
+}
+
+.mt-3 {
+margin-top: 0.75rem;
+}
+
+.mr-3 {
+margin-right: 0.75rem;
+}
+
+.h-full {
+height: 100%;
+}
+
+.gradient-text {
+background: linear-gradient(60deg, rgb(0, 102, 191), rgb(166, 64, 145));
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+
+.gradient-border {
+border: 2px solid transparent;
+background-clip: padding-box;
+position: relative;
+}
+
+.gradient-border::before {
+content: '';
+position: absolute;
+top: -2px;
+left: -2px;
+right: -2px;
+bottom: -2px;
+background: linear-gradient(60deg, rgb(0, 102, 191), rgb(166, 64, 145));
+border-radius: inherit;
+z-index: -1;
+}
